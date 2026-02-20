@@ -1,0 +1,176 @@
+.breakdance-icon-atom.bd-icon-download-ready {
+  position: relative;
+  overflow: visible;
+}
+
+.bd-icon-downloader-enabled .breakdance-icon-atom.bd-icon-download-ready {
+  outline: 1px dashed rgba(18, 96, 255, 0.65);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.breakdance-icon-atom .bd-icon-download-actions {
+  position: absolute;
+  top: -0.55rem;
+  right: -0.55rem;
+  z-index: 7;
+  display: flex;
+  gap: 0.35rem;
+  opacity: 0;
+  transform: translateY(-2px);
+  pointer-events: none;
+  transition: opacity 140ms ease, transform 140ms ease;
+}
+
+.bd-icon-downloader-enabled .breakdance-icon-atom.bd-icon-download-ready:hover > .bd-icon-download-actions,
+.bd-icon-downloader-enabled .breakdance-icon-atom.bd-icon-download-ready:focus-within > .bd-icon-download-actions {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.bd-icon-downloader-disabled .breakdance-icon-atom .bd-icon-download-actions {
+  display: none !important;
+}
+
+.breakdance-icon-atom .bd-icon-download-action {
+  width: 1.65rem;
+  height: 1.65rem;
+  border-radius: 999px;
+  border: 1px solid #111111;
+  background: #ffffff;
+  color: #111111;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.breakdance-icon-atom .bd-icon-download-action:focus-visible,
+.breakdance-icon-atom .bd-icon-download-action:hover {
+  background: #111111;
+  color: #ffffff;
+  outline: none;
+}
+
+.breakdance-icon-atom .bd-icon-download-action svg {
+  width: 0.9rem;
+  height: 0.9rem;
+  fill: currentColor;
+}
+
+.bd-icon-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.bd-icon-modal-overlay[hidden] {
+  display: none !important;
+}
+
+.bd-icon-modal {
+  width: min(420px, 95vw);
+  background: #ffffff;
+  border-radius: 10px;
+  border: 1px solid #dcdcdc;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.25);
+}
+
+.bd-icon-modal__header {
+  padding: 1rem 1rem 0.25rem;
+}
+
+.bd-icon-modal__header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+  line-height: 1.25;
+}
+
+.bd-icon-modal__body {
+  padding: 0.75rem 1rem 1rem;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.bd-icon-modal__field {
+  display: grid;
+  gap: 0.4rem;
+  font-size: 0.92rem;
+}
+
+.bd-icon-modal__field input[type='color'] {
+  width: 100%;
+  min-height: 2rem;
+  border: 1px solid #d5d5d5;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.bd-icon-modal__field input[type='text'],
+.bd-icon-modal__field select {
+  width: 100%;
+  min-height: 2rem;
+  border: 1px solid #d5d5d5;
+  border-radius: 6px;
+  padding: 0.35rem 0.5rem;
+  font-size: 0.92rem;
+}
+
+.bd-icon-modal__field--inline {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+
+.bd-icon-modal__field--inline legend {
+  margin-bottom: 0.35rem;
+  font-size: 0.92rem;
+}
+
+.bd-icon-modal__field--inline label {
+  margin-right: 1rem;
+  font-size: 0.92rem;
+}
+
+.bd-icon-modal__actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.55rem;
+  margin-top: 0.15rem;
+}
+
+.bd-icon-modal__actions button {
+  border-radius: 6px;
+  border: 1px solid #111111;
+  padding: 0.45rem 0.7rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background: #ffffff;
+  color: #111111;
+}
+
+.bd-icon-modal__actions .bd-icon-modal__submit {
+  background: #111111;
+  color: #ffffff;
+}
+
+.bd-icon-modal__actions .bd-icon-modal__submit:hover,
+.bd-icon-modal__actions .bd-icon-modal__submit:focus-visible {
+  background: #2c2c2c;
+}
+
+.bd-icon-modal__actions .bd-icon-modal__cancel:hover,
+.bd-icon-modal__actions .bd-icon-modal__cancel:focus-visible {
+  background: #f3f3f3;
+}
+
+.bd-icon-modal__field.is-hidden {
+  display: none;
+}
